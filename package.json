@@ -1,5 +1,6 @@
 {
   "name": "sulakhan-portfolio",
+  "version": "1.0.0",
   "private": true,
   "workspaces": [
     "apps/portfolio-web"
@@ -7,6 +8,7 @@
   "scripts": {
     "dev": "npm run dev --workspace portfolio-web",
     "build": "npm run build --workspace portfolio-web",
+    "start": "npm run start --workspace portfolio-web",
     "check": "npm run check --workspace portfolio-web",
     "test": "npm run test --workspace portfolio-web"
   },
