@@ -1,7 +1,7 @@
 'use client';
 import { useCallback, useEffect, useRef, useState } from 'react';
 
-const welcome = 'Hello, I’m Sulakhan Singh, a QA Automation Engineer specializing in Playwright, Selenium, and API testing. I build reliable test frameworks and explore AI-assisted quality engineering. Welcome to my portfolio.';
+const welcome = 'Hello, I’m Sulakhan Singh, a QA Automation Engineer specializing in Playwright, Selenium, and API testing. I build reliable test frameworks and explore AI-assisted quality engineering. Welcome to my portfolio. Scroll to view my projects below';
 
 type VoiceStatus = 'ready' | 'playing' | 'blocked' | 'failed' | 'unavailable' | 'voice-missing';
 const voiceKey = (voice: SpeechSynthesisVoice) => voice.voiceURI || voice.name;
